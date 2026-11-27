@@ -1,0 +1,8 @@
+Origin: OPAAL
+Label: apt stable
+Archive: stable
+Suite: stable
+Codename: stable
+Acquire-By-Hash: yes
+Architecture: arm64
+Component: main
