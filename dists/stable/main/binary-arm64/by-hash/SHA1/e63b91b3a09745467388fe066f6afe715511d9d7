@@ -1,0 +1,17 @@
+Package: opaal
+Priority: optional
+Section: devel
+Maintainer: OPAAL <215871776+ajhahnde@users.noreply.github.com>
+Architecture: arm64
+Version: 1.12.0-1
+Depends: libc6 (>= 2.35)
+Filename: pool/main/o/opaal/opaal_1.12.0-1_arm64.deb
+Size: 4588336
+MD5sum: 8c25efb4b431d42db1e4a7a6b069cc9b
+SHA1: 9bbdfaf326ff9661db693f10422d0d34d11ec976
+SHA256: 5c7508a102d789a260787a9c529b20ec9777ada29a7d2c08ccfaa89691a3e8a2
+SHA512: 327168c3386b47f41c71b4f5214edbd1b97ab9953b4f91f21f573a25a1a40493290e7d2656f2033a911f976e8079f71371b6e2ab05657454aec06e4a0dc75e0a
+Description: OPAAL command-line tools and language server
+ Operational Programming and Automation Language tools for Linux.
+Homepage: https://github.com/ajhahnde/opaal
+
