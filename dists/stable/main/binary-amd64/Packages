@@ -3,14 +3,14 @@ Priority: optional
 Section: devel
 Maintainer: OPAAL <215871776+ajhahnde@users.noreply.github.com>
 Architecture: amd64
-Version: 1.12.0-1
+Version: 1.13.0-1
 Depends: libc6 (>= 2.35)
-Filename: pool/main/o/opaal/opaal_1.12.0-1_amd64.deb
-Size: 4907814
-MD5sum: 258ec779e7af9545ffd48d47983c716f
-SHA1: 33e2dddfc3dde7bcefe3d31eb7c15b2784293157
-SHA256: 7f8758e4469afe1a0d262841e87e99fd1deef1c055d366246ce99848f22b3864
-SHA512: b9d17a1a80f2cd45f609cddf249c3842976d259c48a945219ed6d06e07ca4f6ad2ba76cbc23c730b97d93fd391d5e386865706495872d0a797f7b5fe02102819
+Filename: pool/main/o/opaal/opaal_1.13.0-1_amd64.deb
+Size: 4650980
+MD5sum: cbd0db90820feeea79b65d2f0ca8f1c8
+SHA1: 7b8df504c650c139e7486cc8a44f88f332d159e9
+SHA256: 3ad6d09c67ec66fca38d551559abf1c12a40cad33bbbad105816e9afd9012d55
+SHA512: 32ecb2ecdb8a750e5780eef1e76d97f04a2aeb98f01fc60f7b38993a18e8217c4836bbd7884d5add6c40034d617ac14baf2c0befdff03f984da36859eca9ef7d
 Description: OPAAL command-line tools and language server
  Operational Programming and Automation Language tools for Linux.
 Homepage: https://github.com/ajhahnde/opaal
